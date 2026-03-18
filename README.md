@@ -39,4 +39,4 @@ bash recuperar.sh documento.pdf
 - Los archivos se guardan en `~/.trash`
 - Se guarda la ruta original en `~/.trash/.metadata`
 - En caso de duplicados se recupera el más reciente
-# papelera
+
